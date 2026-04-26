@@ -1,0 +1,1215 @@
+{
+  "scenario": [
+    {
+      "type": "fade",
+      "color": "#000",
+      "duration": 1500
+    },
+    {
+      "type": "narration",
+      "text": "2026년 4월 어느 비 오는 새벽.",
+      "bg": "black"
+    },
+    {
+      "type": "narration",
+      "text": "내 우편함에 검은 봉투 하나가 도착했다.",
+      "bg": "black"
+    },
+    {
+      "type": "narration",
+      "text": "발신인은 없었다.",
+      "bg": "black"
+    },
+    {
+      "type": "narration",
+      "text": "단 한 글자만 적혀 있었을 뿐.",
+      "bg": "black"
+    },
+    {
+      "type": "title_card",
+      "text": "X",
+      "subtitle": "—누구지?",
+      "duration": 2500
+    },
+    {
+      "type": "bg",
+      "image": "bg_office",
+      "fade": true
+    },
+    {
+      "type": "narration",
+      "text": "탐정 사무소. 새벽 3시.",
+      "bg_overlay": true
+    },
+    {
+      "type": "narration",
+      "text": "녹색 램프만이 책상 위를 비추고 있다."
+    },
+    {
+      "type": "sfx",
+      "sound": "rain"
+    },
+    {
+      "type": "dialog",
+      "char": "knox",
+      "name": "녹스",
+      "text": "...열어보지 마.",
+      "expr": "warning"
+    },
+    {
+      "type": "dialog",
+      "char": "knox",
+      "name": "녹스",
+      "text": "이 봉투, 뭔가 이상한 기운이 느껴져."
+    },
+    {
+      "type": "dialog",
+      "char": "protagonist",
+      "name": "나",
+      "text": "녹스, 너 또 그 '고양이의 직감' 얘기야?",
+      "expr": "default"
+    },
+    {
+      "type": "dialog",
+      "char": "knox",
+      "name": "녹스",
+      "text": "농담 아니야. 봉투 안에서... 죽음의 냄새가 나."
+    },
+    {
+      "type": "choice",
+      "prompt": "어떻게 할까?",
+      "options": [
+        {
+          "text": "녹스의 말을 무시하고 봉투를 연다",
+          "next": "open"
+        },
+        {
+          "text": "녹스의 충고를 받아들인다",
+          "next": "listen"
+        },
+        {
+          "text": "일단 봉투를 책상 서랍에 넣어둔다",
+          "next": "drawer"
+        }
+      ]
+    }
+  ],
+  "branches": {
+    "open": [
+      {
+        "type": "dialog",
+        "char": "protagonist",
+        "name": "나",
+        "text": "...미안 녹스. 궁금해서 못 참겠어."
+      },
+      {
+        "type": "sfx",
+        "sound": "paper"
+      },
+      {
+        "type": "narration",
+        "text": "봉투를 열자, 한 장의 사진과 짧은 메모가 떨어졌다."
+      },
+      {
+        "type": "dialog",
+        "char": "protagonist",
+        "name": "나",
+        "text": "...이게 뭐야?",
+        "expr": "shock"
+      },
+      {
+        "type": "narration",
+        "text": "사진 속에는 한 여자가 찍혀 있었다.",
+        "bg_overlay": true
+      },
+      {
+        "type": "narration",
+        "text": "어두운 골목에서 누군가에게 인사를 건네는 듯한 모습."
+      },
+      {
+        "type": "narration",
+        "text": "그리고 그 옆엔 메모 한 장."
+      },
+      {
+        "type": "memo",
+        "text": "그녀는 마지막으로 그를 _____ 했다.\n그리고 다시는 돌아오지 못했다.",
+        "blank_pos": 1
+      },
+      {
+        "type": "vocab",
+        "korean": "인사하다, 맞이하다",
+        "answer": "greet",
+        "context": "메모의 빈칸"
+      },
+      {
+        "type": "dialog",
+        "char": "knox",
+        "name": "녹스",
+        "text": "'greet'... 인사하다라는 뜻이지.",
+        "expr": "thinking"
+      },
+      {
+        "type": "dialog",
+        "char": "knox",
+        "name": "녹스",
+        "text": "이 사진의 여자가 사라진 사건이라는 건가...?"
+      },
+      {
+        "type": "dialog",
+        "char": "protagonist",
+        "name": "나",
+        "text": "'다시는 돌아오지 못했다'... 설마 살인사건?"
+      },
+      {
+        "type": "shake"
+      },
+      {
+        "type": "sfx",
+        "sound": "thunder"
+      },
+      {
+        "type": "narration",
+        "text": "갑자기 천둥소리가 울리고, 사무소 전등이 깜빡인다."
+      },
+      {
+        "type": "dialog",
+        "char": "knox",
+        "name": "녹스",
+        "text": "...누가 우리를 보고 있어.",
+        "expr": "alert"
+      },
+      {
+        "type": "bg",
+        "image": "villain_x",
+        "fade": true
+      },
+      {
+        "type": "dialog",
+        "char": "x",
+        "name": "???",
+        "text": "...드디어 봉투를 열었군.",
+        "expr": "default"
+      },
+      {
+        "type": "dialog",
+        "char": "x",
+        "name": "???",
+        "text": "환영해, 작은 탐정. 게임을 시작하지."
+      },
+      {
+        "type": "bg",
+        "image": "bg_office",
+        "fade": true
+      },
+      {
+        "type": "dialog",
+        "char": "protagonist",
+        "name": "나",
+        "text": "...뭐야 방금? 환청인가?",
+        "expr": "shock"
+      },
+      {
+        "type": "dialog",
+        "char": "knox",
+        "name": "녹스",
+        "text": "환청 아니야. X가 우리에게 말을 걸었어."
+      },
+      {
+        "type": "narration",
+        "text": "메모 뒷면에 또 다른 글귀가 있었다."
+      },
+      {
+        "type": "memo",
+        "text": "If you want to ___________ with me,\nsolve the puzzle.",
+        "blank_pos": 1
+      },
+      {
+        "type": "vocab",
+        "korean": "의사소통하다",
+        "answer": "communicate",
+        "context": "X의 메시지"
+      },
+      {
+        "type": "dialog",
+        "char": "knox",
+        "name": "녹스",
+        "text": "communicate... '의사소통하다'야."
+      },
+      {
+        "type": "dialog",
+        "char": "knox",
+        "name": "녹스",
+        "text": "X와 대화하려면 수수께끼를 풀라는 거지."
+      },
+      {
+        "type": "dialog",
+        "char": "protagonist",
+        "name": "나",
+        "text": "...받아들이겠어. 도전한다.",
+        "expr": "determined"
+      },
+      {
+        "type": "narration",
+        "text": "메모의 가장자리에 작은 글씨로 단서가 적혀 있었다."
+      },
+      {
+        "type": "memo",
+        "text": "The ________ of the dead\nis silence.",
+        "blank_pos": 1
+      },
+      {
+        "type": "vocab",
+        "korean": "언어, 말",
+        "answer": "language",
+        "context": "X의 시"
+      },
+      {
+        "type": "dialog",
+        "char": "knox",
+        "name": "녹스",
+        "text": "language... '죽은 자의 언어는 침묵이다'."
+      },
+      {
+        "type": "dialog",
+        "char": "knox",
+        "name": "녹스",
+        "text": "...뭔가 의미심장하네."
+      },
+      {
+        "type": "sfx",
+        "sound": "knock"
+      },
+      {
+        "type": "narration",
+        "text": "그때, 사무소 문을 두드리는 소리가 들렸다."
+      },
+      {
+        "type": "dialog",
+        "char": "knox",
+        "name": "녹스",
+        "text": "이 시간에 누구지?",
+        "expr": "alert"
+      },
+      {
+        "type": "narration",
+        "text": "문 앞에는 비에 젖은 한 남자가 서 있었다.",
+        "bg": "black"
+      },
+      {
+        "type": "dialog",
+        "char": "client",
+        "name": "남자",
+        "text": "...탐정님이신가요? 도와주세요. 제 동생이 사라졌어요.",
+        "expr": "default"
+      },
+      {
+        "type": "dialog",
+        "char": "protagonist",
+        "name": "나",
+        "text": "들어오세요. 자세히 말씀해주세요.",
+        "expr": "default"
+      },
+      {
+        "type": "dialog",
+        "char": "client",
+        "name": "남자",
+        "text": "동생 이름은 '서연'이에요. 어제 저녁 누군가와 만난 후로 연락이 끊겼습니다."
+      },
+      {
+        "type": "dialog",
+        "char": "client",
+        "name": "남자",
+        "text": "마지막 문자가... 이상해요."
+      },
+      {
+        "type": "memo",
+        "text": "오빠... 그 사람이 자꾸 내게\n____________ 거려. 무서워.",
+        "blank_pos": 1
+      },
+      {
+        "type": "vocab",
+        "korean": "속삭이다",
+        "answer": "whisper",
+        "context": "서연의 마지막 문자"
+      },
+      {
+        "type": "dialog",
+        "char": "knox",
+        "name": "녹스",
+        "text": "whisper... '속삭이다'.",
+        "expr": "thinking"
+      },
+      {
+        "type": "dialog",
+        "char": "knox",
+        "name": "녹스",
+        "text": "누군가 그녀에게 계속 속삭였다는 뜻이야."
+      },
+      {
+        "type": "dialog",
+        "char": "client",
+        "name": "남자",
+        "text": "혹시... 동생이 누구를 만났는지 아세요?"
+      },
+      {
+        "type": "dialog",
+        "char": "client",
+        "name": "남자",
+        "text": "친구가 그러더군요. 며칠 전에 한 남자가 자기 자신을 _________ 했다고."
+      },
+      {
+        "type": "vocab",
+        "korean": "소개하다",
+        "answer": "introduce",
+        "context": "친구의 증언"
+      },
+      {
+        "type": "dialog",
+        "char": "knox",
+        "name": "녹스",
+        "text": "introduce... 그 남자가 자기를 소개하면서 접근했군.",
+        "expr": "thinking"
+      },
+      {
+        "type": "narration",
+        "text": "남자가 동생의 사진을 보여주었다.",
+        "bg_overlay": true
+      },
+      {
+        "type": "narration",
+        "text": "...이 사진."
+      },
+      {
+        "type": "narration",
+        "text": "X가 보낸 봉투 속 사진과 똑같은 여자였다."
+      },
+      {
+        "type": "shake"
+      },
+      {
+        "type": "dialog",
+        "char": "protagonist",
+        "name": "나",
+        "text": "잠깐... 이 사람이 동생이에요?!",
+        "expr": "shock"
+      },
+      {
+        "type": "dialog",
+        "char": "client",
+        "name": "남자",
+        "text": "네? 어떻게 아세요?"
+      },
+      {
+        "type": "dialog",
+        "char": "protagonist",
+        "name": "나",
+        "text": "이 봉투에... 같은 사진이 들어 있었어요.",
+        "expr": "shock"
+      },
+      {
+        "type": "dialog",
+        "char": "client",
+        "name": "남자",
+        "text": "...?!"
+      },
+      {
+        "type": "dialog",
+        "char": "client",
+        "name": "남자",
+        "text": "그러고 보니 동생이 한번 ________ 했던 적이 있어요."
+      },
+      {
+        "type": "dialog",
+        "char": "client",
+        "name": "남자",
+        "text": "'X'라는 사람을 만나기로 했다고."
+      },
+      {
+        "type": "vocab",
+        "korean": "언급하다, 말하다",
+        "answer": "mention",
+        "context": "오빠의 회상"
+      },
+      {
+        "type": "dialog",
+        "char": "knox",
+        "name": "녹스",
+        "text": "mention... 그녀가 X를 언급했어!",
+        "expr": "alert"
+      },
+      {
+        "type": "dialog",
+        "char": "knox",
+        "name": "녹스",
+        "text": "이건 명백한 단서야. 서연 씨를 찾는 첫걸음이지."
+      },
+      {
+        "type": "narration",
+        "text": "정리하자."
+      },
+      {
+        "type": "narration",
+        "text": "1. X라는 자가 봉투를 보냄"
+      },
+      {
+        "type": "narration",
+        "text": "2. 그 봉투에는 서연의 사진과 메모"
+      },
+      {
+        "type": "narration",
+        "text": "3. 서연은 누군가 자기소개를 했고, 그자가 자꾸 속삭였다고 함"
+      },
+      {
+        "type": "dialog",
+        "char": "protagonist",
+        "name": "나",
+        "text": "...즉, X = 서연을 마지막으로 만난 그 남자.",
+        "expr": "determined"
+      },
+      {
+        "type": "dialog",
+        "char": "knox",
+        "name": "녹스",
+        "text": "그래. X가 우리에게 도전장을 던진 거야.",
+        "expr": "thinking"
+      },
+      {
+        "type": "dialog",
+        "char": "knox",
+        "name": "녹스",
+        "text": "어쩌면 서연 씨를 미끼로 우리를 시험하려는 걸지도 몰라."
+      },
+      {
+        "type": "choice",
+        "prompt": "이 사건을 맡을까?",
+        "options": [
+          {
+            "text": "맡는다 - 반드시 X를 잡겠다",
+            "next": "accept"
+          },
+          {
+            "text": "위험하다 - 경찰에 넘긴다",
+            "next": "police"
+          }
+        ]
+      }
+    ],
+    "listen": [
+      {
+        "type": "dialog",
+        "char": "protagonist",
+        "name": "나",
+        "text": "...알았어. 너의 직감을 믿을게."
+      },
+      {
+        "type": "dialog",
+        "char": "knox",
+        "name": "녹스",
+        "text": "현명한 선택이야. 일단 다른 단서부터 찾자."
+      },
+      {
+        "type": "narration",
+        "text": "하지만 봉투의 존재는 계속 마음에 걸렸다."
+      },
+      {
+        "type": "narration",
+        "text": "...결국 한 시간 뒤, 호기심을 못 이기고 봉투를 열고 말았다."
+      },
+      {
+        "type": "goto",
+        "branch": "open"
+      }
+    ],
+    "drawer": [
+      {
+        "type": "dialog",
+        "char": "protagonist",
+        "name": "나",
+        "text": "일단 보류. 다른 일부터 처리하자."
+      },
+      {
+        "type": "narration",
+        "text": "하지만 한 시간 뒤, 서랍에서 이상한 빛이 새어 나왔다."
+      },
+      {
+        "type": "shake"
+      },
+      {
+        "type": "dialog",
+        "char": "knox",
+        "name": "녹스",
+        "text": "...뭐야 저거?",
+        "expr": "alert"
+      },
+      {
+        "type": "narration",
+        "text": "서랍을 열어보니 봉투가 스스로 열려 있었다."
+      },
+      {
+        "type": "dialog",
+        "char": "protagonist",
+        "name": "나",
+        "text": "이게 가능한 일이야?",
+        "expr": "shock"
+      },
+      {
+        "type": "goto",
+        "branch": "open"
+      }
+    ],
+    "accept": [
+      {
+        "type": "dialog",
+        "char": "protagonist",
+        "name": "나",
+        "text": "맡겠습니다. 반드시 동생 분을 찾아드릴게요.",
+        "expr": "determined"
+      },
+      {
+        "type": "dialog",
+        "char": "client",
+        "name": "남자",
+        "text": "고맙습니다... 정말 고맙습니다!"
+      },
+      {
+        "type": "dialog",
+        "char": "client",
+        "name": "남자",
+        "text": "그리고... 동생이 그 남자에 대해 했던 말이 있어요."
+      },
+      {
+        "type": "dialog",
+        "char": "client",
+        "name": "남자",
+        "text": "그의 ________ 가 너무 매끄러워서 의심스러웠대요."
+      },
+      {
+        "type": "vocab",
+        "korean": "연설, 말",
+        "answer": "speech",
+        "context": "X의 화술"
+      },
+      {
+        "type": "dialog",
+        "char": "knox",
+        "name": "녹스",
+        "text": "speech가 매끄럽다... X는 말솜씨가 뛰어난 자야.",
+        "expr": "thinking"
+      },
+      {
+        "type": "dialog",
+        "char": "client",
+        "name": "남자",
+        "text": "그와의 ____________ 끝에 동생은 그를 따라갔다고 해요."
+      },
+      {
+        "type": "vocab",
+        "korean": "대화",
+        "answer": "conversation",
+        "context": "X와 서연의 만남"
+      },
+      {
+        "type": "dialog",
+        "char": "knox",
+        "name": "녹스",
+        "text": "그렇다면... 그 자가 우리를 ________ 하려 할 거야."
+      },
+      {
+        "type": "vocab",
+        "korean": "피하다, 막다",
+        "answer": "avoid",
+        "context": "X의 행동 예측"
+      },
+      {
+        "type": "dialog",
+        "char": "knox",
+        "name": "녹스",
+        "text": "이 의뢰인을 _______ 해도 될까?",
+        "expr": "thinking"
+      },
+      {
+        "type": "vocab",
+        "korean": "신뢰하다, 믿다",
+        "answer": "trust",
+        "context": "녹스의 의심"
+      },
+      {
+        "type": "dialog",
+        "char": "protagonist",
+        "name": "나",
+        "text": "...왜? 의심돼?",
+        "expr": "default"
+      },
+      {
+        "type": "dialog",
+        "char": "knox",
+        "name": "녹스",
+        "text": "그냥 본능이야. 이 사건, 단순하지 않을 거야."
+      },
+      {
+        "type": "narration",
+        "text": "남자가 떠나며 살짝 인사를 했다."
+      },
+      {
+        "type": "dialog",
+        "char": "client",
+        "name": "남자",
+        "text": "잘 부탁드립니다.",
+        "expr": "default"
+      },
+      {
+        "type": "dialog",
+        "char": "knox",
+        "name": "녹스",
+        "text": "...저 ________, 봤어?",
+        "expr": "alert"
+      },
+      {
+        "type": "vocab",
+        "korean": "몸짓, 제스처",
+        "answer": "gesture",
+        "context": "남자의 행동"
+      },
+      {
+        "type": "dialog",
+        "char": "knox",
+        "name": "녹스",
+        "text": "남자가 살짝 고개를 숙였어. 평범한 인사 같지만..."
+      },
+      {
+        "type": "dialog",
+        "char": "knox",
+        "name": "녹스",
+        "text": "...너무 연습된 동작이었어."
+      },
+      {
+        "type": "vocab",
+        "korean": "고개 숙여 인사하다, 절",
+        "answer": "bow",
+        "context": "남자의 인사 동작"
+      },
+      {
+        "type": "dialog",
+        "char": "knox",
+        "name": "녹스",
+        "text": "그리고 내가 한마디 했을 때, 그 사람이 살짝 _____ 했어.",
+        "expr": "thinking"
+      },
+      {
+        "type": "vocab",
+        "korean": "고개를 끄덕이다",
+        "answer": "nod",
+        "context": "남자의 미세한 반응"
+      },
+      {
+        "type": "dialog",
+        "char": "knox",
+        "name": "녹스",
+        "text": "내가 '서연'이라고 이름을 댔는데..."
+      },
+      {
+        "type": "dialog",
+        "char": "knox",
+        "name": "녹스",
+        "text": "친오빠라면서 자기 동생 이름에 '아 그래' 식으로 끄덕인다고?"
+      },
+      {
+        "type": "shake"
+      },
+      {
+        "type": "dialog",
+        "char": "protagonist",
+        "name": "나",
+        "text": "설마... 저 사람이 진짜 오빠가 아니라는 거야?!",
+        "expr": "shock"
+      },
+      {
+        "type": "choice",
+        "prompt": "어떻게 할까?",
+        "options": [
+          {
+            "text": "지금 당장 남자를 추격한다",
+            "next": "chase"
+          },
+          {
+            "text": "더 많은 단서를 모으고 신중하게 움직인다",
+            "next": "investigate"
+          }
+        ]
+      }
+    ],
+    "police": [
+      {
+        "type": "dialog",
+        "char": "protagonist",
+        "name": "나",
+        "text": "죄송해요. 이건 제 능력 밖이에요. 경찰에 신고해야 해요."
+      },
+      {
+        "type": "dialog",
+        "char": "client",
+        "name": "남자",
+        "text": "...알겠습니다. 그럼 제가 직접..."
+      },
+      {
+        "type": "narration",
+        "text": "남자는 떠났다."
+      },
+      {
+        "type": "narration",
+        "text": "그날 밤, 뉴스에서 한 여성의 시신이 발견되었다는 보도가 나왔다."
+      },
+      {
+        "type": "narration",
+        "text": "이름은 '김서연'."
+      },
+      {
+        "type": "dialog",
+        "char": "protagonist",
+        "name": "나",
+        "text": "...!!!",
+        "expr": "shock"
+      },
+      {
+        "type": "dialog",
+        "char": "knox",
+        "name": "녹스",
+        "text": "내가 봉투를 열지 말랬지... 하지만 무시한다고 사건이 사라지진 않아.",
+        "expr": "warning"
+      },
+      {
+        "type": "dialog",
+        "char": "knox",
+        "name": "녹스",
+        "text": "다시 처음부터 도전해 볼래?"
+      },
+      {
+        "type": "end",
+        "type_id": "bad",
+        "title": "BAD ENDING",
+        "subtitle": "외면한 진실",
+        "message": "사건을 외면한 결과는 비극이었다.\n다시 도전해보자."
+      }
+    ],
+    "chase": [
+      {
+        "type": "dialog",
+        "char": "protagonist",
+        "name": "나",
+        "text": "잠깐만요! 거기 서요!",
+        "expr": "determined"
+      },
+      {
+        "type": "narration",
+        "text": "급히 사무소를 뛰쳐나갔지만, 남자는 이미 빗속으로 사라진 후였다."
+      },
+      {
+        "type": "dialog",
+        "char": "knox",
+        "name": "녹스",
+        "text": "...너무 성급했어. 저 사람을 잡았다 해도 결정적 증거가 없잖아.",
+        "expr": "warning"
+      },
+      {
+        "type": "dialog",
+        "char": "protagonist",
+        "name": "나",
+        "text": "그래도 가만히 있을 순 없잖아!",
+        "expr": "shock"
+      },
+      {
+        "type": "dialog",
+        "char": "knox",
+        "name": "녹스",
+        "text": "냉정해. 추리는 감정이 아니야."
+      },
+      {
+        "type": "goto",
+        "branch": "investigate"
+      }
+    ],
+    "investigate": [
+      {
+        "type": "dialog",
+        "char": "protagonist",
+        "name": "나",
+        "text": "...침착해야 해. 단서를 더 모으자.",
+        "expr": "determined"
+      },
+      {
+        "type": "narration",
+        "text": "남자가 두고 간 명함을 살펴봤다."
+      },
+      {
+        "type": "narration",
+        "text": "뒤에 작은 글씨로 무언가 적혀 있었다."
+      },
+      {
+        "type": "memo",
+        "text": "Let's _____ tomorrow at the cafe.\n— Y",
+        "blank_pos": 1
+      },
+      {
+        "type": "vocab",
+        "korean": "수다를 떨다, 잡담",
+        "answer": "chat",
+        "context": "명함의 메모"
+      },
+      {
+        "type": "dialog",
+        "char": "knox",
+        "name": "녹스",
+        "text": "chat... 누군가와 카페에서 수다를 떨자고 약속했어.",
+        "expr": "thinking"
+      },
+      {
+        "type": "dialog",
+        "char": "knox",
+        "name": "녹스",
+        "text": "그리고 'Y'라는 이니셜. 이게 누구지?"
+      },
+      {
+        "type": "narration",
+        "text": "휴대폰을 살펴보니 그 남자가 우리에게 보낸 메시지가 있었다."
+      },
+      {
+        "type": "memo",
+        "text": "감사합니다. 곧 _____ 드리겠습니다.\n—Y로부터",
+        "blank_pos": 1
+      },
+      {
+        "type": "vocab",
+        "korean": "대답하다, 대답",
+        "answer": "reply",
+        "context": "남자의 메시지"
+      },
+      {
+        "type": "shake"
+      },
+      {
+        "type": "dialog",
+        "char": "protagonist",
+        "name": "나",
+        "text": "...!! 저 사람 이름이 'Y'야!",
+        "expr": "shock"
+      },
+      {
+        "type": "dialog",
+        "char": "knox",
+        "name": "녹스",
+        "text": "그리고 자기 동생과 카페에서 만나기로 한 그 'Y'와 같은 인물이지.",
+        "expr": "alert"
+      },
+      {
+        "type": "dialog",
+        "char": "knox",
+        "name": "녹스",
+        "text": "그는 오빠인 _________ 한 거야. 진짜 가족이 아니라.",
+        "expr": "alert"
+      },
+      {
+        "type": "vocab",
+        "korean": "~인 체하다",
+        "answer": "pretend",
+        "context": "Y의 정체"
+      },
+      {
+        "type": "dialog",
+        "char": "knox",
+        "name": "녹스",
+        "text": "이건 매우 ________ 한 신호야. 함정일 가능성이 높아.",
+        "expr": "warning"
+      },
+      {
+        "type": "vocab",
+        "korean": "부정적인",
+        "answer": "negative",
+        "context": "녹스의 직감"
+      },
+      {
+        "type": "dialog",
+        "char": "knox",
+        "name": "녹스",
+        "text": "내가 ______ 한다. 이건 너무 위험해.",
+        "expr": "warning"
+      },
+      {
+        "type": "vocab",
+        "korean": "반대하다, 물건, 목적",
+        "answer": "object",
+        "context": "녹스의 반대"
+      },
+      {
+        "type": "dialog",
+        "char": "protagonist",
+        "name": "나",
+        "text": "녹스, 미안하지만 _________ 야. 이대로 두면 서연 씨가 위험해.",
+        "expr": "determined"
+      },
+      {
+        "type": "vocab",
+        "korean": "동의하지 않다, 의견이 다르다",
+        "answer": "disagree",
+        "context": "주인공의 결심"
+      },
+      {
+        "type": "dialog",
+        "char": "knox",
+        "name": "녹스",
+        "text": "...정말 결심한 거야? 마음 안 바뀔 거지?",
+        "expr": "thinking"
+      },
+      {
+        "type": "vocab",
+        "korean": "마음, 정신",
+        "answer": "mind",
+        "context": "녹스의 확인"
+      },
+      {
+        "type": "dialog",
+        "char": "knox",
+        "name": "녹스",
+        "text": "그래... 그럼 ______ 할게. 함께 가자."
+      },
+      {
+        "type": "vocab",
+        "korean": "받아들이다",
+        "answer": "accept",
+        "context": "녹스의 결단"
+      },
+      {
+        "type": "narration",
+        "text": "우리는 명함에 적힌 카페로 향했다."
+      },
+      {
+        "type": "bg",
+        "image": "bg_office",
+        "fade": true
+      },
+      {
+        "type": "narration",
+        "text": "카페 입구에서 우리는 작전을 짰다."
+      },
+      {
+        "type": "dialog",
+        "char": "knox",
+        "name": "녹스",
+        "text": "Y가 나타나면 어떻게 _______ 할지 정해두자.",
+        "expr": "thinking"
+      },
+      {
+        "type": "vocab",
+        "korean": "논의하다, 토론하다",
+        "answer": "discuss",
+        "context": "작전 회의"
+      },
+      {
+        "type": "dialog",
+        "char": "knox",
+        "name": "녹스",
+        "text": "내가 _______ 할게. 너는 손님인 척하고, 내가 그의 가방을 살펴볼게.",
+        "expr": "thinking"
+      },
+      {
+        "type": "vocab",
+        "korean": "제안하다",
+        "answer": "suggest",
+        "context": "녹스의 작전"
+      },
+      {
+        "type": "dialog",
+        "char": "knox",
+        "name": "녹스",
+        "text": "그리고 절대 흥분하지 마. 침착하라고 ________ 할게.",
+        "expr": "warning"
+      },
+      {
+        "type": "vocab",
+        "korean": "충고하다, 조언하다",
+        "answer": "advise",
+        "context": "녹스의 충고"
+      },
+      {
+        "type": "dialog",
+        "char": "knox",
+        "name": "녹스",
+        "text": "할 수 있어. 너를 ___________ 해.",
+        "expr": "default"
+      },
+      {
+        "type": "vocab",
+        "korean": "용기를 북돋우다, 장려하다",
+        "answer": "encourage",
+        "context": "녹스의 격려"
+      },
+      {
+        "type": "narration",
+        "text": "카페에 들어서니 그 남자, Y가 이미 자리에 앉아 있었다."
+      },
+      {
+        "type": "narration",
+        "text": "...이쪽을 바라보고 있었다. 마치 기다리고 있었던 것처럼."
+      },
+      {
+        "type": "dialog",
+        "char": "knox",
+        "name": "녹스",
+        "text": "조심해. 그가 어떻게 _____ 할지 모르니까.",
+        "expr": "alert"
+      },
+      {
+        "type": "vocab",
+        "korean": "반응하다",
+        "answer": "react",
+        "context": "Y의 반응 예측"
+      },
+      {
+        "type": "bg",
+        "image": "villain_x",
+        "fade": true
+      },
+      {
+        "type": "dialog",
+        "char": "x",
+        "name": "Y",
+        "text": "...오, 빠르군. 예상보다 빨리 왔어.",
+        "expr": "default"
+      },
+      {
+        "type": "dialog",
+        "char": "x",
+        "name": "Y",
+        "text": "탐정 견습생이라더니, 제법인데?"
+      },
+      {
+        "type": "shake"
+      },
+      {
+        "type": "dialog",
+        "char": "protagonist",
+        "name": "나",
+        "text": "당신이 X군요. 서연 씨 어디 있어요?",
+        "expr": "determined"
+      },
+      {
+        "type": "dialog",
+        "char": "x",
+        "name": "Y",
+        "text": "...그 질문에 _________ 할 의무는 없는데?",
+        "expr": "default"
+      },
+      {
+        "type": "vocab",
+        "korean": "대답하다, 반응하다",
+        "answer": "respond",
+        "context": "X의 회피"
+      },
+      {
+        "type": "dialog",
+        "char": "x",
+        "name": "Y",
+        "text": "하지만 너의 추리력은 _______ 할 만하군."
+      },
+      {
+        "type": "vocab",
+        "korean": "칭찬하다, 칭찬",
+        "answer": "praise",
+        "context": "X의 칭찬"
+      },
+      {
+        "type": "dialog",
+        "char": "x",
+        "name": "Y",
+        "text": "사람들은 보통 내 앞에서 ____ 하지. 살려달라고."
+      },
+      {
+        "type": "vocab",
+        "korean": "간청하다, 구걸하다",
+        "answer": "beg",
+        "context": "X의 위협"
+      },
+      {
+        "type": "dialog",
+        "char": "x",
+        "name": "Y",
+        "text": "이번 사건은 _______ 될 거야. 또 다른 피해자가 나올 거고.",
+        "expr": "default"
+      },
+      {
+        "type": "vocab",
+        "korean": "반복하다, 반복",
+        "answer": "repeat",
+        "context": "X의 예고"
+      },
+      {
+        "type": "shake"
+      },
+      {
+        "type": "sfx",
+        "sound": "thunder"
+      },
+      {
+        "type": "dialog",
+        "char": "x",
+        "name": "Y",
+        "text": "다음에 또 만나자. 작은 탐정.",
+        "expr": "default"
+      },
+      {
+        "type": "narration",
+        "text": "X는 그렇게 사라졌다.",
+        "bg": "black"
+      },
+      {
+        "type": "narration",
+        "text": "테이블 위에는 한 장의 메모만이 남아 있었다."
+      },
+      {
+        "type": "memo",
+        "text": "사건 #1 완료\n\n다음 사건의 무대는...\n버려진 저택.\n\n— X",
+        "blank_pos": -1
+      },
+      {
+        "type": "bg",
+        "image": "bg_office",
+        "fade": true
+      },
+      {
+        "type": "dialog",
+        "char": "knox",
+        "name": "녹스",
+        "text": "...놓쳤어. 하지만 그가 다시 올 거야.",
+        "expr": "thinking"
+      },
+      {
+        "type": "dialog",
+        "char": "protagonist",
+        "name": "나",
+        "text": "그래. 다음에는 반드시 잡을 거야.",
+        "expr": "determined"
+      },
+      {
+        "type": "dialog",
+        "char": "knox",
+        "name": "녹스",
+        "text": "그리고 서연 씨도 찾아야지."
+      },
+      {
+        "type": "narration",
+        "text": "이렇게 첫 번째 사건은 미완으로 끝났다.",
+        "bg_overlay": true
+      },
+      {
+        "type": "narration",
+        "text": "하지만 그것은 더 큰 미스터리의 시작에 불과했다."
+      },
+      {
+        "type": "end",
+        "type_id": "good",
+        "title": "DAY 8 - 완료",
+        "subtitle": "사라진 첫인사",
+        "message": "당신은 30개의 단어를 마스터했고,\nX의 흔적을 처음으로 발견했다.\n\n다음 사건: DAY 9 - 유령 저택의 비밀\n곧 공개됩니다."
+      }
+    ]
+  }
+}
